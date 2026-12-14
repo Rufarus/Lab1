@@ -1,0 +1,150 @@
+{
+  "brewery": {
+    "name": "CraftBrew Co.",
+    "warehouse": {
+      "name": "Главный склад",
+      "ingredients": [
+        {
+          "name": "Солод светлый",
+          "quantity_kg": 100.0
+        },
+        {
+          "name": "Хмель",
+          "quantity_kg": 20.0
+        },
+        {
+          "name": "Дрожжи",
+          "quantity_kg": 5.0
+        }
+      ],
+      "beer_stock": [
+        {
+          "style": "IPA",
+          "liters": 198
+        },
+        {
+          "style": "Stout",
+          "liters": 149
+        }
+      ]
+    },
+    "styles": [
+      {
+        "name": "IPA",
+        "abv": 6.0,
+        "ibu": 60,
+        "srm": 8,
+        "price_per_liter": 350.0
+      },
+      {
+        "name": "Stout",
+        "abv": 5.5,
+        "ibu": 30,
+        "srm": 40,
+        "price_per_liter": 380.0
+      }
+    ],
+    "recipes": [
+      {
+        "name": "IPA-рецепт",
+        "abv_target": 6.0,
+        "ibu_target": 60,
+        "srm_target": 8,
+        "steps": [
+          {
+            "name": "Затирание",
+            "duration_minutes": 60,
+            "requirements": [
+              {
+                "ingredient": "Солод светлый",
+                "amount_kg": 50.0
+              }
+            ]
+          },
+          {
+            "name": "Кипячение",
+            "duration_minutes": 90,
+            "requirements": [
+              {
+                "ingredient": "Хмель",
+                "amount_kg": 2.0
+              }
+            ]
+          },
+          {
+            "name": "Брожение",
+            "duration_minutes": 7200,
+            "requirements": [
+              {
+                "ingredient": "Дрожжи",
+                "amount_kg": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "cash": {
+      "name": "Касса №1",
+      "revenue": 1080.0
+    },
+    "employees": [
+      {
+        "name": "Анна"
+      },
+      {
+        "name": "Борис"
+      }
+    ],
+    "customers": [
+      {
+        "name": "Иван",
+        "phone": "+79990000001"
+      },
+      {
+        "name": "Мария",
+        "phone": "+79990000002"
+      }
+    ],
+    "orders": [
+      {
+        "order_id": "ORD-001",
+        "customer_name": "Иван",
+        "items": [
+          {
+            "style": "IPA",
+            "liters": 2
+          }
+        ],
+        "status": "Served",
+        "total_price": 700.0
+      },
+      {
+        "order_id": "ORD-002",
+        "customer_name": "Мария",
+        "items": [
+          {
+            "style": "Stout",
+            "liters": 1
+          }
+        ],
+        "status": "Served",
+        "total_price": 380.0
+      }
+    ],
+    "sales_history": [
+      {
+        "order_id": "ORD-001",
+        "customer_name": "Иван",
+        "amount": 700.0,
+        "status": "Served"
+      },
+      {
+        "order_id": "ORD-002",
+        "customer_name": "Мария",
+        "amount": 380.0,
+        "status": "Served"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<brewery name="CraftBrew Co.">
+  <warehouse name="Главный склад">
+    <ingredients>
+      <ingredient name="Солод светлый" quantity_kg="100.0" />
+      <ingredient name="Хмель" quantity_kg="20.0" />
+      <ingredient name="Дрожжи" quantity_kg="5.0" />
+    </ingredients>
+    <beer_stock>
+      <item style="IPA" liters="198" />
+      <item style="Stout" liters="149" />
+    </beer_stock>
+  </warehouse>
+  <styles>
+    <style name="IPA" abv="6.0" ibu="60" srm="8" price_per_liter="350.0" />
+    <style name="Stout" abv="5.5" ibu="30" srm="40" price_per_liter="380.0" />
+  </styles>
+  <recipes>
+    <recipe name="IPA-рецепт" abv_target="6.0" ibu_target="60" srm_target="8">
+      <step name="Затирание" duration_minutes="60">
+        <requirement ingredient="Солод светлый" amount_kg="50.0" />
+      </step>
+      <step name="Кипячение" duration_minutes="90">
+        <requirement ingredient="Хмель" amount_kg="2.0" />
+      </step>
+      <step name="Брожение" duration_minutes="7200">
+        <requirement ingredient="Дрожжи" amount_kg="0.5" />
+      </step>
+    </recipe>
+  </recipes>
+  <cash name="Касса №1" revenue="1080.0" />
+  <employees>
+    <employee name="Анна" />
+    <employee name="Борис" />
+  </employees>
+  <customers>
+    <customer name="Иван" phone="+79990000001" />
+    <customer name="Мария" phone="+79990000002" />
+  </customers>
+  <orders>
+    <order order_id="ORD-001" customer_name="Иван" status="Served" total_price="700.0">
+      <item style="IPA" liters="2" />
+    </order>
+    <order order_id="ORD-002" customer_name="Мария" status="Served" total_price="380.0">
+      <item style="Stout" liters="1" />
+    </order>
+  </orders>
+  <sales_history>
+    <record order_id="ORD-001" customer_name="Иван" amount="700.0" status="Served" />
+    <record order_id="ORD-002" customer_name="Мария" amount="380.0" status="Served" />
+  </sales_history>
+</brewery>
